@@ -142,11 +142,7 @@ The Excel dashboard brings together the main sales KPIs and analysis views.
 
 ### Dashboard Preview
 
-Upload your dashboard screenshot into the repository's `Dashboard` folder with the filename `FNP_Sales_Analysis_Dashboard.png` for the preview below to render.
-
-![FNP Sales Analysis Dashboard](./Dashboard/FNP_Sales_Analysis_Dashboard.png)
-
-### Interactive Filters
+![FNP Sales Analysis Dashboard](./Dashboard/Fnp_Sales_Analysis_Dashboard.png)### Interactive Filters
 
 - **Order Date Filter:** Explore sales performance across selected order dates and periods.
 - **Delivery Date Filter:** Examine orders across different delivery periods.
